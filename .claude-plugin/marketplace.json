@@ -1,0 +1,15 @@
+{
+  "name": "aidenybai",
+  "description": "Aiden Bai's agent skills.",
+  "owner": {
+    "name": "Aiden Bai",
+    "url": "https://aidenybai.com"
+  },
+  "plugins": [
+    {
+      "name": "aiden",
+      "source": "./",
+      "description": "The agent skills Aiden Bai uses every day to build and review user interfaces."
+    }
+  ]
+}
